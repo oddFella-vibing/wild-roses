@@ -54,9 +54,9 @@ export default function DetailOverlay({
       </div>
 
       {/* 3. RIGHT: THE DETAILS */}
-      <div className="w-2/5 h-full border-l border-black/[0.05] p-16 flex flex-col justify-center space-y-12">
+      <div className="w-2/5 h-full border-l border-black/[0.05] p-6 md:p-16 flex flex-col justify-center space-y-12">
         <div className="space-y-4">
-          <h2 className="text-5xl text-black italic tracking-tighter leading-tight">
+          <h2 className="md:text-5xl text-2xl text-black italic tracking-tighter leading-tight">
             {active.title}
           </h2>
           <div className="h-px w-12 bg-black/10" />
